@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="收集最实用的 AI 提示词配方，按场景分类，一键复制即用。覆盖 Claude、Cursor、GPT、DeepSeek 等主流工具。"><title>AI 提示词配方库</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:#060412;color:#EEEAF5;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;line-height:1.7}
+.container{max-width:1150px;margin:0 auto;padding:0 24px}
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:14px 0;transition:all .4s}
+nav.scrolled{background:rgba(0,0,0,0.85);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,0.06)}
+nav .container{display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:24px;font-weight:800;color:#D4AF37}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{color:#8E8AA0;text-decoration:none;font-size:14px;transition:color .3s}
+.nav-links a:hover{color:#D4AF37}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 0 80px}
+.hero h1{font-size:clamp(36px,7vw,64px);font-weight:800;line-height:1.2;max-width:700px;margin:0 auto}
+.hero h1 .highlight{background:linear-gradient(135deg,#D4AF37,#7B2FBE);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p{font-size:clamp(15px,2.5vw,18px);color:#8E8AA0;max-width:520px;margin:24px auto 40px}
+.btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 36px;border-radius:30px;font-size:15px;font-weight:600;text-decoration:none;transition:all .3s;cursor:pointer;border:none}
+.btn-primary{background:linear-gradient(135deg,#D4AF37,#7B2FBE);color:#fff;box-shadow:0 4px 24px rgba(123,47,190,0.3)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 8px 36px rgba(123,47,190,0.5)}
+.btn-ghost{background:transparent;color:#D4AF37;border:1.5px solid rgba(255,255,255,0.15)}
+.btn-ghost:hover{background:rgba(255,255,255,0.05);border-color:#D4AF37}
+.section{padding:100px 0}
+.section-label{display:inline-block;padding:4px 14px;border-radius:20px;background:rgba(123,47,190,0.1);border:1px solid rgba(123,47,190,0.2);font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#7B2FBE;margin-bottom:16px}
+.section-title{font-size:clamp(28px,5vw,42px);font-weight:700;margin-bottom:12px}
+.section-sub{color:#8E8AA0;max-width:540px;margin-bottom:48px;font-size:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.card{background:rgba(20,16,40,0.8);border:1px solid rgba(255,255,255,0.06);border-radius:12px;padding:32px;transition:all .3s}
+.card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.15)}
+.card-icon{font-size:36px;margin-bottom:16px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{color:#8E8AA0;font-size:14px;line-height:1.8}
+.cta{text-align:center;padding:120px 0;background:linear-gradient(180deg,transparent,rgba(123,47,190,0.05))}
+.cta h2{font-size:clamp(28px,5vw,40px);margin-bottom:16px}
+.cta p{color:#8E8AA0;margin-bottom:36px}
+footer{text-align:center;padding:40px 0;border-top:1px solid rgba(255,255,255,0.05);color:#8E8AA0;font-size:13px}
+.reveal{opacity:0;transform:translateY(30px);transition:all .6s ease-out}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:768px){.nav-links{display:none}.cards{grid-template-columns:1fr}.section{padding:60px 0}}
+</style>
+</head>
+<body>
+<nav id="nav"><div class="container">
+<a href="#" class="logo">AI 提示词配方库</a>
+<div class="nav-links"><a href="#features">为什么用配方库</a>
+<a href="#categories">覆盖你所有的 AI 使用场景</a>
+<a href="#join">🧪 准备好提升你的 AI 效率了吗？</a></div>
+</div></nav>
+<section class="hero">
+  <div class="container"><h1>AI 提示词<span class='highlight'>配方库</span></h1>
+  <p>收集 Claude、Cursor、GPT、DeepSeek 等工具的精选提示词配方。从入门到进阶，按场景分类，即搜即用。</p>
+  <div class="btns">
+    <a href="#features" class="btn btn-primary">🧪 浏览配方库</a>
+    <a href="#join" class="btn btn-ghost">📱 打开小程序</a>
+  </div></div></section><section class="section" id="features">
+  <div class="container"><div class="section-label">四大核心</div>
+  <h2 class="section-title">为什么用配方库</h2>
+  <p class="section-sub">不再每次重新想提示词——收藏、搜索、复用</p>
+  <div class="cards"><div class="card reveal"><div class="card-icon">🧪</div><h3>按场景筛选</h3><p>写作、编程、设计、数据分析……每个场景都有对应的配方，不用从零摸索。</p></div>
+<div class="card reveal"><div class="card-icon">📋</div><h3>一键复制</h3><p>每个配方都有完整的提示词文本和参数说明，复制粘贴就能用。</p></div>
+<div class="card reveal"><div class="card-icon">🔧</div><h3>多工具适配</h3><p>覆盖 Claude Code、Cursor、GPT、DeepSeek 等主流 AI 工具，标注兼容性和效果评分。</p></div>
+<div class="card reveal"><div class="card-icon">🤝</div><h3>社区共建</h3><p>每个人都可以提交自己的配方，经过社区验证后收录入库。好的提示词应该共享。</p></div></div></div></section><section class="section" id="categories">
+  <div class="container"><div class="section-label">配方分类</div>
+  <h2 class="section-title">覆盖你所有的 AI 使用场景</h2>
+  <p class="section-sub">六大分类，从入门到专家</p>
+  <div class="cards"><div class="card reveal"><div class="card-icon">✍️</div><h3>写作与文案</h3><p>公众号文章、小红书笔记、邮件、报告、创意文案</p></div>
+<div class="card reveal"><div class="card-icon">💻</div><h3>编程与开发</h3><p>Cursor/Claude Code 代码生成、重构、Debug、架构设计</p></div>
+<div class="card reveal"><div class="card-icon">🎨</div><h3>设计与创意</h3><p>AI 生图提示词、UI 设计建议、配色方案</p></div>
+<div class="card reveal"><div class="card-icon">📊</div><h3>数据分析</h3><p>Excel 公式生成、SQL 查询、数据可视化、报表自动化</p></div>
+<div class="card reveal"><div class="card-icon">🔬</div><h3>学习与研究</h3><p>论文研读、知识梳理、概念解释、学习路径规划</p></div>
+<div class="card reveal"><div class="card-icon">⚡</div><h3>效率自动化</h3><p>工作流自动化、批处理脚本、日常任务 AI 化</p></div></div></div></section><section class="cta" id="join">
+  <div class="container"><h2>🧪 准备好提升你的 AI 效率了吗？</h2>
+  <p>微信搜索小程序「AI炼金配方库」，随时随地查配方。或关注公众号「AIpot」获取每周新配方推送。</p>
+  <a href="#" class="btn btn-primary">📱 打开小程序</a></div></section>
+<footer><div class="container"><p>&copy; 2026 AI 提示词配方库</p></div></footer>
+<script>
+window.addEventListener('scroll',()=>{document.getElementById('nav').classList.toggle('scrolled',window.scrollY>80)});
+new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')})},{threshold:0.1}).observe(document.querySelectorAll('.reveal'));
+</script>
+</body></html>
